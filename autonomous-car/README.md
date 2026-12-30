@@ -2,7 +2,7 @@
 
 An autonomous car project using Raspberry Pi, OpenCV, and DC motors.
 
-The car uses a camera to detect lane lines, calculate the lane center, and control the motors to follow the lane.
+This project implements a robot that detects and follows a red-colored object using a Raspberry Pi camera and computer vision techniques.
 
 ## Hardware
 
@@ -19,13 +19,6 @@ The car uses a camera to detect lane lines, calculate the lane center, and contr
 * Picamera2
 * RPi.GPIO
 
-## Features
+## Output
 
-* Lane Detection
-* Lane Center Detection
-* Motor Control
-* Basic Lane Following
-
-## Author
-
-AmirMohammad-N
+<img width="577" height="676" alt="photo_2026-12-30_19-13-32" src="https://github.com/user-attachments/assets/b55353dc-9113-4eb7-9a0b-89a725825ec9" />
